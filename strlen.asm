@@ -8,10 +8,9 @@ import kernel32, ExitProcess, 'ExitProcess'
 import msvcrt, printf, 'printf', scanf, 'scanf'
 section '.data' data readable writeable
 dSpec db '%d',0
-sSpec db '%s',0
+sSpec db '%99s',0
 Stroka db 100 dup(?)
-Privet db "Vvedite Stroku Bez Probelov: ", 0x0D,
-0x0A, 0
+Privet db "Vvedite Stroku Bez Probelov: ", 0x0D, 0x0A, 0
 section '.text' code readable executable
 proc GetStrNum uses ebx ecx, strAddr:Dword
  mov ebx, [strAddr]
